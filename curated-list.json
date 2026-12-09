@@ -1,0 +1,25 @@
+{
+  "plugin": {
+    "name": "ponytail",
+    "version": "5.3.3-curated.1",
+    "description": "Curated, skills-only subset of DietrichGebert/ponytail (no hooks, no band, no statusline)"
+  },
+  "upstream": {
+    "repository": "https://github.com/DietrichGebert/ponytail",
+    "pinnedCommit": "ebd8654c"
+  },
+  "skills": [
+    {
+      "name": "ponytail",
+      "path": "ponytail"
+    },
+    {
+      "name": "ponytail-review",
+      "path": "ponytail-review"
+    },
+    {
+      "name": "ponytail-audit",
+      "path": "ponytail-audit"
+    }
+  ]
+}
